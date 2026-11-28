@@ -1,0 +1,26 @@
+{
+  "model": "TCL 55C645",
+  "series": "C645",
+  "model_year": 2023,
+  "platform": "Google TV",
+  "display": "4K UHD QLED",
+  "motion_features": [
+    "MEMC",
+    "120Hz DLG Game Accelerator"
+  ],
+  "connectivity": {
+    "wifi": "2.4 GHz and 5 GHz dual-band",
+    "bluetooth": "Bluetooth 5.0"
+  },
+  "remote_reference": "User-supplied original remote layout; TCL region manuals show that remote and app-button layouts can vary by market.",
+  "regional_remote_model_reference": "RC902V (listed on TCL's Australia 55C645 product sheet; confirm local physical remote separately)",
+  "integration_status": {
+    "wifi": "Included local bridge for Android TV Remote Service v2; pairing requires TV IP and an on-screen code. Validate on the physical 55C645 before claiming complete compatibility.",
+    "bluetooth": "TV Bluetooth 5.0 hardware confirmed; direct control from this web bridge is not implemented. A native Bluetooth companion and model-specific validation are still required."
+  },
+  "sources": [
+    "https://www.tcl.com/sa/en/support-tv/model/55c645",
+    "https://www.tcl.com/content/dam/brandsite/region/australia/AU_Mediacenter/download/55C645_Product_Specifications_Final.pdf",
+    "https://github.com/tronikos/androidtvremote2"
+  ]
+}

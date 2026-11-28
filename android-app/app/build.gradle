@@ -1,0 +1,33 @@
+plugins {
+    id 'com.android.application'
+    id 'com.chaquo.python'
+}
+
+android {
+    namespace 'com.bandarnet.tclremote'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.bandarnet.tclremote'
+        minSdk 28
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+        ndk { abiFilters 'arm64-v8a' }
+    }
+}
+
+dependencies {
+    implementation 'androidx.annotation:annotation:1.9.1'
+}
+
+chaquopy {
+    defaultConfig {
+        version '3.13'
+        pip {
+            install 'androidtvremote2==0.3.3'
+            install 'cryptography==42.0.8'
+            install 'protobuf>=5,<7'
+        }
+    }
+}
